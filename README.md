@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-MERN%20Stack-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/UI%2FUX-Design-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Workshops-Frontend-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Growing-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MERN%20Stack-Building%20Full%20Stack%20Web%20Apps-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/UI%2FUX-Crafting%20Modern%20User%20Experiences-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Workshops-Training%20Future%20Developers-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Growth-Continuously%20Learning%20%26%20Improving-success?style=for-the-badge" />
 </p>
 
 ---
